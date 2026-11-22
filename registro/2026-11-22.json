@@ -1,6 +1,49 @@
 {
   "notas": [
     {
+      "id": "cmwsd1ai30005on15r4djjtj7",
+      "fecha": "2026-11-22",
+      "seccion": "LOCAL",
+      "titulo": "Un conductor salió ileso tras volcar e incendiarse su auto en la zona rural de La Criolla",
+      "bajada": "El siniestro ocurrió el domingo por la mañana en avenida Alberdi, entre Las Mandarinas y Los Naranjos. Intervinieron los bomberos y la comisaría de La Criolla.",
+      "cuerpo": "<p>El conductor de un Chevrolet Onix resultó ileso este domingo 22 de noviembre después de que el auto volcara en un tramo rural de avenida Alberdi, en La Criolla. El fuego que se inició tras el vuelco destruyó el vehículo, según informó Conectados Concordia.</p><p>El siniestro ocurrió durante la mañana, entre las calles Las Mandarinas y Los Naranjos. De acuerdo con la información de la Jefatura Departamental Concordia difundida por Elonce, el conductor perdió el control del auto y volcó sobre la calzada. Las causas seguían bajo investigación.</p><p>Los bomberos de La Criolla extinguieron las llamas. Para entonces, el incendio ya había alcanzado todo el vehículo. Personal de la comisaría local intervino en el lugar y documentó lo ocurrido.</p>",
+      "fuentes": [
+        {
+          "medio": "Conectados Concordia",
+          "url": "https://conectadosconcordiaok.com.ar/volco-con-su-automovil-y-el-vehiculo-termino-completamente-incendiado/",
+          "citar": true
+        },
+        {
+          "medio": "Elonce",
+          "url": "https://www.elonce.com/policiales/volco-un-automovil-en-una-zona-rural-de-la-criolla-y-se-incendio-por-completo.htm",
+          "citar": true
+        }
+      ],
+      "foto": {
+        "url": "https://conectadosconcordiaok.com.ar/wp-content/uploads/2026/11/239c03fd-b46b-42b9-b3ea-c03f991580da.jpg",
+        "credito": "Conectados Concordia"
+      }
+    },
+    {
+      "id": "cmwsd16dy00011bsg3p3li8mr",
+      "fecha": "2026-11-22",
+      "seccion": "LOCAL",
+      "titulo": "Más de 100 personas recibieron atención médica gratuita en Los Charrúas",
+      "bajada": "Profesionales del Sanatorio Adventista del Plata atendieron el sábado a vecinos de la localidad y de la zona. Hubo consultas de seis especialidades.",
+      "cuerpo": "<p>Más de 100 personas se atendieron el sábado 21 de noviembre en Los Charrúas durante una jornada gratuita del Sanatorio Adventista del Plata, según informó Diario La Gacela. A las consultas asistieron tanto vecinos del pueblo como personas de otras localidades de la región.</p><p>La atención se extendió desde las 10 de la mañana hasta las 6 de la tarde. Durante esas ocho horas, los vecinos pudieron consultar en la localidad con profesionales de clínica médica, cardiología y hepatología.</p><p>El equipo también atendió consultas de traumatología, reumatología y psicología. Además de la atención profesional, la jornada incluyó un espacio de asistencia espiritual, de acuerdo con el medio local.</p>",
+      "fuentes": [
+        {
+          "medio": "Diario La Gacela",
+          "url": "https://www.diariolagacela.com.ar/los-charruas/el-sanatorio-adventista-del-plata-realizo-una-jornada-de-atencion-medica-gratuita-en-los-charruas/",
+          "citar": true
+        }
+      ],
+      "foto": {
+        "url": "https://www.diariolagacela.com.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-21-at-19.58.23-edited.jpeg",
+        "credito": "Diario La Gacela"
+      }
+    },
+    {
       "id": "cmwscjttx0005qimrvhdkggvp",
       "fecha": "2026-11-22",
       "seccion": "REGIONAL",
