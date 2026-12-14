@@ -88,7 +88,7 @@
       "seccion": "PAIS",
       "titulo": "Paro de la CGT el 21 de diciembre: ATE evalúa llevarlo a 24 horas y con movilización",
       "bajada": "La central obrera definió un cese de actividades de cuatro horas contra el ajuste y los despidos. Varios gremios adhieren, pero reclaman medidas más fuertes.",
-      "cuerpo": "<p>La CGT realizará el lunes 21 de diciembre un paro nacional de cuatro horas, sin movilización, en rechazo al ajuste y a los despidos. Según informó El Cronista, la modalidad de la medida generó críticas entre los sindicatos más combativos, que adhieren pero plantean que hace falta una respuesta más contundente.</p><p>El anuncio llega después de semanas de tensión con el Gobierno. A fines de noviembre, el cosecretario general de la central, Jorge Sola, había adelantado que habría un cese de actividades en diciembre y que se buscaría sumar a los gremios del transporte. En ese momento, la CGT también reclamaba por la crisis de las obras sociales sindicales y había marchado a la Superintendencia de Servicios de Salud.</p><h2>Las posturas de los gremios</h2><p>La Asociación Trabajadores del Estado (ATE) analiza convertir la jornada en un paro de 24 horas con marcha, y lo definirá este martes. Su secretario general, Rodolfo Aguiar, sostuvo que una medida de cuatro horas no alcanza para frenar los despidos ni el ajuste: \"Cuatro horas no frenan a Milei\", afirmó.</p><p>Los pilotos de APLA, que conduce Pablo Biró, se sumarán, aunque cuestionaron lo que consideran falta de voluntad de lucha de la conducción cegetista; todavía resta definir cómo afectará a los vuelos. Los aceiteros que encabeza Daniel Yofra también adhieren, y la forma de aplicar el paro dependerá del ciclo de producción de cada planta.</p><p>En las universidades, la CONADU, con Clara Chevalier al frente, concentra sus fuerzas en las jornadas del debate del Presupuesto, el 17 y el 22 de diciembre, y aclaró que no obstaculizará las acciones de la CGT. La CONADU Histórica convocó a un paro de 24 horas el 17 de diciembre y a no tomar exámenes en el turno de diciembre.</p><p>Según El Cronista, el horario exacto del paro del 21 todavía no fue precisado.</p>",
+      "cuerpo": "<p>La CGT realizará el lunes 21 de diciembre un paro nacional de cuatro horas, sin movilización, en rechazo al ajuste y a los despidos. Según informó El Cronista, la modalidad de la medida generó críticas entre los sindicatos más combativos, que adhieren pero plantean que hace falta una respuesta más contundente.</p><p>La central había definido la medida a comienzos de diciembre, según informó entonces La Nación, después de semanas de tensión con el Gobierno. A fines de noviembre, el cosecretario general de la central, Jorge Sola, había adelantado que habría un cese de actividades en diciembre y que se buscaría sumar a los gremios del transporte. En ese momento, la CGT también reclamaba por la crisis de las obras sociales sindicales y había marchado a la Superintendencia de Servicios de Salud.</p><h2>Las posturas de los gremios</h2><p>La Asociación Trabajadores del Estado (ATE) analiza convertir la jornada en un paro de 24 horas con marcha, y lo definirá este martes. Su secretario general, Rodolfo Aguiar, sostuvo que una medida de cuatro horas no alcanza para frenar los despidos ni el ajuste: \"Cuatro horas no frenan a Milei\", afirmó.</p><p>Los pilotos de APLA, que conduce Pablo Biró, se sumarán, aunque cuestionaron lo que consideran falta de voluntad de lucha de la conducción cegetista; todavía resta definir cómo afectará a los vuelos. Los aceiteros que encabeza Daniel Yofra también adhieren, y la forma de aplicar el paro dependerá del ciclo de producción de cada planta.</p><p>En las universidades, la CONADU, con Clara Chevalier al frente, concentra sus fuerzas en las jornadas del debate del Presupuesto, el 17 y el 22 de diciembre, y aclaró que no obstaculizará las acciones de la CGT. La CONADU Histórica convocó a un paro de 24 horas el 17 de diciembre y a no tomar exámenes en el turno de diciembre.</p><p>Según El Cronista, el horario exacto del paro del 21 todavía no fue precisado.</p>",
       "fuentes": [
         {
           "medio": "El Cronista",
@@ -99,11 +99,16 @@
           "medio": "El Cronista",
           "url": "https://www.cronista.com/informacion-gral/la-cgt-confirmo-paros-parciales-para-diciembre-que-se-sabe-sobre-las-interrupciones-y-que-servicios-podrian-quedar-afectados/",
           "citar": true
+        },
+        {
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/politica/la-cgt-activaria-un-paro-parcial-de-cuatro-horas-antes-de-la-navidad-nid03122026/",
+          "citar": true
         }
       ],
       "foto": {
-        "url": "https://www.cronista.com/resizer/v2/S3G7WL3GUJG47E4LJCNTBI7PUE.jpg?auth=b13e6cf35eebaaebf7782530fe59bbe552f5083aa44e60067c1f8065cd1633f0&height=630&width=1200&quality=70&smart=true",
-        "credito": "El Cronista (archivo)"
+        "url": "https://www.lanacion.com.ar/resizer/v2/jorge-sola-integrante-del-triunvirato-de-mando-de-67MXBEIIINCMNMNMPWNR232LKA.jpeg?auth=20638642b1fae8d5e4bc8ce734c468b75a55d896f85309cb97d999088c1f3b4c&width=1200&height=800&quality=70&smart=true",
+        "credito": "Nicolás Suárez, vía La Nación (archivo)"
       }
     },
     {
